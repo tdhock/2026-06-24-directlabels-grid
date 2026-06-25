@@ -1,0 +1,1058 @@
+{
+ "geoms": {
+ "geom1_line_labels": {
+ "geom": "line",
+"classed": "geom1_line_labels",
+"aes": {
+"x": "year",
+"y": "life.expectancy",
+"colour": "country",
+"group": "country",
+"showSelected1": "country"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"showSelected": "country",
+"help_showSelected": "country" 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"group": "character",
+"showSelected1": "character",
+"PANEL": "integer"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"group" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom1_line_labels_chunk1.tsv": {
+ "bytes":     4253,
+"rows": 104 
+} 
+} 
+},
+"geom2_point_labels": {
+ "geom": "point",
+"classed": "geom2_point_labels",
+"aes": {
+"x": "year",
+"y": "life.expectancy",
+"key": "paste(year, country)",
+"showSelected.variable": "selector",
+"showSelected.value": "Offset",
+"showSelected2": "country"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        5,
+"showSelected": [ "Offset", "country" ],
+"help_showSelected": [ "country", "one of: [offset1960, offset2011]" ] 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"key": "character",
+"showSelected.variable": "character",
+"showSelected.value": "character",
+"showSelected2": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected2",
+"showSelected.variable",
+"showSelected.value" 
+],
+"subset_order": [
+ "showSelected2",
+"showSelected.variable" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom2_point_labels_chunk1.tsv": {
+ "bytes":   112707,
+"rows": 1764 
+} 
+} 
+},
+"geom3_rect_labels": {
+ "geom": "rect",
+"classed": "geom3_rect_labels",
+"aes": {
+"xmin": "year - hjust * rect.w",
+"xmax": "year + (1 - hjust) * rect.w",
+"ymax": "life.expectancy + rect.up",
+"colour": "country",
+"key": "paste(year, country)",
+"ymin": "life.expectancy - rect.down",
+"showSelected.variable": "selector",
+"showSelected.value": "Offset",
+"showSelected2": "country"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "#FFFFFF",
+"showSelected": [ "Offset", "country" ],
+"help_showSelected": [ "country", "one of: [offset1960, offset2011]" ] 
+},
+"types": {
+"colour": "rgb",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric",
+"key": "character",
+"showSelected.variable": "character",
+"showSelected.value": "character",
+"showSelected2": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected2",
+"showSelected.variable",
+"showSelected.value" 
+],
+"subset_order": [
+ "showSelected2",
+"showSelected.variable" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom3_rect_labels_chunk1.tsv": {
+ "bytes":   169178,
+"rows": 1764 
+} 
+} 
+},
+"geom4_text_labels": {
+ "geom": "text",
+"classed": "geom4_text_labels",
+"aes": {
+"x": "year",
+"y": "life.expectancy",
+"hjust": "hjust",
+"key": "paste(year, country)",
+"label": "country",
+"showSelected.variable": "selector",
+"showSelected.value": "Offset",
+"showSelected2": "country"
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"size":       20,
+"showSelected": [ "Offset", "country" ],
+"help_showSelected": [ "country", "one of: [offset1960, offset2011]" ] 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"key": "character",
+"label": "character",
+"showSelected.variable": "character",
+"showSelected.value": "character",
+"showSelected2": "character",
+"PANEL": "integer",
+"group": "character",
+"anchor": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected2",
+"showSelected.variable",
+"showSelected.value" 
+],
+"subset_order": [
+ "showSelected2",
+"showSelected.variable" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom4_text_labels_chunk1.tsv": {
+ "bytes":   137416,
+"rows": 1764 
+} 
+} 
+},
+"geom5_tile_heat1960": {
+ "geom": "rect",
+"classed": "geom5_tile_heat1960",
+"aes": {
+"x": "Singapore",
+"y": "Iceland",
+"fill": "RMSE",
+"clickSelects.variable": "selector",
+"clickSelects.value": "Offset"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"clickSelects": "Offset",
+"help_clickSelects": "offset1960" 
+},
+"types": {
+"fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"clickSelects.variable": "character",
+"clickSelects.value": "character",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom5_tile_heat1960_chunk1.tsv": {
+ "bytes":    56896,
+"rows": 441 
+} 
+} 
+},
+"geom6_point_heat1960": {
+ "geom": "point",
+"classed": "geom6_point_heat1960",
+"aes": {
+"x": "Singapore",
+"y": "Iceland",
+"colour": "point",
+"clickSelects.variable": "selector",
+"clickSelects.value": "Offset",
+"showSelected1": "point"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "transparent",
+"showSelected": "point",
+"clickSelects": "Offset",
+"help_showSelected": "point",
+"help_clickSelects": "offset1960" 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"clickSelects.variable": "character",
+"clickSelects.value": "character",
+"showSelected1": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom6_point_heat1960_chunk1.tsv": {
+ "bytes":      128,
+"rows": 1 
+} 
+} 
+},
+"geom7_tile_heat2011": {
+ "geom": "rect",
+"classed": "geom7_tile_heat2011",
+"aes": {
+"x": "Singapore",
+"y": "Iceland",
+"fill": "RMSE",
+"clickSelects.variable": "selector",
+"clickSelects.value": "Offset"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"clickSelects": "Offset",
+"help_clickSelects": "offset2011" 
+},
+"types": {
+"fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"clickSelects.variable": "character",
+"clickSelects.value": "character",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom7_tile_heat2011_chunk1.tsv": {
+ "bytes":    56896,
+"rows": 441 
+} 
+} 
+},
+"geom8_point_heat2011": {
+ "geom": "point",
+"classed": "geom8_point_heat2011",
+"aes": {
+"x": "Singapore",
+"y": "Iceland",
+"colour": "point",
+"clickSelects.variable": "selector",
+"clickSelects.value": "Offset",
+"showSelected1": "point"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "transparent",
+"showSelected": "point",
+"clickSelects": "Offset",
+"help_showSelected": "point",
+"help_clickSelects": "offset2011" 
+},
+"types": {
+"colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"clickSelects.variable": "character",
+"clickSelects.value": "character",
+"showSelected1": "character",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1,
+"chunk_info": {
+ "geom8_point_heat2011_chunk1.tsv": {
+ "bytes":      196,
+"rows": 2 
+} 
+} 
+} 
+},
+"duration": {
+ "offset1960":      500,
+"offset2011":      500 
+},
+"selectors": {
+ "country": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"showSelected": true,
+"selected": [ "Iceland", "Singapore" ],
+"levels": [ "Iceland", "Singapore" ],
+"update": [
+ "geom1_line_labels",
+"geom2_point_labels",
+"geom3_rect_labels",
+"geom4_text_labels" 
+] 
+},
+"point": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"showSelected": true,
+"selected": "min",
+"levels": "min",
+"update": [
+ "geom6_point_heat1960",
+"geom8_point_heat2011" 
+] 
+},
+"offset1960": {
+ "is.variable.value": true,
+"type": "single",
+"showSelected": true,
+"clickSelects": true,
+"selected": "0, 0",
+"levels": [ "-5, -5", "-5, -4.5", "-5, -4", "-5, -3.5", "-5, -3", "-5, -2.5", "-5, -2", "-5, -1.5", "-5, -1", "-5, -0.5", "-5, 0", "-5, 0.5", "-5, 1", "-5, 1.5", "-5, 2", "-5, 2.5", "-5, 3", "-5, 3.5", "-5, 4", "-5, 4.5", "-5, 5", "-4.5, -5", "-4.5, -4.5", "-4.5, -4", "-4.5, -3.5", "-4.5, -3", "-4.5, -2.5", "-4.5, -2", "-4.5, -1.5", "-4.5, -1", "-4.5, -0.5", "-4.5, 0", "-4.5, 0.5", "-4.5, 1", "-4.5, 1.5", "-4.5, 2", "-4.5, 2.5", "-4.5, 3", "-4.5, 3.5", "-4.5, 4", "-4.5, 4.5", "-4.5, 5", "-4, -5", "-4, -4.5", "-4, -4", "-4, -3.5", "-4, -3", "-4, -2.5", "-4, -2", "-4, -1.5", "-4, -1", "-4, -0.5", "-4, 0", "-4, 0.5", "-4, 1", "-4, 1.5", "-4, 2", "-4, 2.5", "-4, 3", "-4, 3.5", "-4, 4", "-4, 4.5", "-4, 5", "-3.5, -5", "-3.5, -4.5", "-3.5, -4", "-3.5, -3.5", "-3.5, -3", "-3.5, -2.5", "-3.5, -2", "-3.5, -1.5", "-3.5, -1", "-3.5, -0.5", "-3.5, 0", "-3.5, 0.5", "-3.5, 1", "-3.5, 1.5", "-3.5, 2", "-3.5, 2.5", "-3.5, 3", "-3.5, 3.5", "-3.5, 4", "-3.5, 4.5", "-3.5, 5", "-3, -5", "-3, -4.5", "-3, -4", "-3, -3.5", "-3, -3", "-3, -2.5", "-3, -2", "-3, -1.5", "-3, -1", "-3, -0.5", "-3, 0", "-3, 0.5", "-3, 1", "-3, 1.5", "-3, 2", "-3, 2.5", "-3, 3", "-3, 3.5", "-3, 4", "-3, 4.5", "-3, 5", "-2.5, -5", "-2.5, -4.5", "-2.5, -4", "-2.5, -3.5", "-2.5, -3", "-2.5, -2.5", "-2.5, -2", "-2.5, -1.5", "-2.5, -1", "-2.5, -0.5", "-2.5, 0", "-2.5, 0.5", "-2.5, 1", "-2.5, 1.5", "-2.5, 2", "-2.5, 2.5", "-2.5, 3", "-2.5, 3.5", "-2.5, 4", "-2.5, 4.5", "-2.5, 5", "-2, -5", "-2, -4.5", "-2, -4", "-2, -3.5", "-2, -3", "-2, -2.5", "-2, -2", "-2, -1.5", "-2, -1", "-2, -0.5", "-2, 0", "-2, 0.5", "-2, 1", "-2, 1.5", "-2, 2", "-2, 2.5", "-2, 3", "-2, 3.5", "-2, 4", "-2, 4.5", "-2, 5", "-1.5, -5", "-1.5, -4.5", "-1.5, -4", "-1.5, -3.5", "-1.5, -3", "-1.5, -2.5", "-1.5, -2", "-1.5, -1.5", "-1.5, -1", "-1.5, -0.5", "-1.5, 0", "-1.5, 0.5", "-1.5, 1", "-1.5, 1.5", "-1.5, 2", "-1.5, 2.5", "-1.5, 3", "-1.5, 3.5", "-1.5, 4", "-1.5, 4.5", "-1.5, 5", "-1, -5", "-1, -4.5", "-1, -4", "-1, -3.5", "-1, -3", "-1, -2.5", "-1, -2", "-1, -1.5", "-1, -1", "-1, -0.5", "-1, 0", "-1, 0.5", "-1, 1", "-1, 1.5", "-1, 2", "-1, 2.5", "-1, 3", "-1, 3.5", "-1, 4", "-1, 4.5", "-1, 5", "-0.5, -5", "-0.5, -4.5", "-0.5, -4", "-0.5, -3.5", "-0.5, -3", "-0.5, -2.5", "-0.5, -2", "-0.5, -1.5", "-0.5, -1", "-0.5, -0.5", "-0.5, 0", "-0.5, 0.5", "-0.5, 1", "-0.5, 1.5", "-0.5, 2", "-0.5, 2.5", "-0.5, 3", "-0.5, 3.5", "-0.5, 4", "-0.5, 4.5", "-0.5, 5", "0, -5", "0, -4.5", "0, -4", "0, -3.5", "0, -3", "0, -2.5", "0, -2", "0, -1.5", "0, -1", "0, -0.5", "0, 0", "0, 0.5", "0, 1", "0, 1.5", "0, 2", "0, 2.5", "0, 3", "0, 3.5", "0, 4", "0, 4.5", "0, 5", "0.5, -5", "0.5, -4.5", "0.5, -4", "0.5, -3.5", "0.5, -3", "0.5, -2.5", "0.5, -2", "0.5, -1.5", "0.5, -1", "0.5, -0.5", "0.5, 0", "0.5, 0.5", "0.5, 1", "0.5, 1.5", "0.5, 2", "0.5, 2.5", "0.5, 3", "0.5, 3.5", "0.5, 4", "0.5, 4.5", "0.5, 5", "1, -5", "1, -4.5", "1, -4", "1, -3.5", "1, -3", "1, -2.5", "1, -2", "1, -1.5", "1, -1", "1, -0.5", "1, 0", "1, 0.5", "1, 1", "1, 1.5", "1, 2", "1, 2.5", "1, 3", "1, 3.5", "1, 4", "1, 4.5", "1, 5", "1.5, -5", "1.5, -4.5", "1.5, -4", "1.5, -3.5", "1.5, -3", "1.5, -2.5", "1.5, -2", "1.5, -1.5", "1.5, -1", "1.5, -0.5", "1.5, 0", "1.5, 0.5", "1.5, 1", "1.5, 1.5", "1.5, 2", "1.5, 2.5", "1.5, 3", "1.5, 3.5", "1.5, 4", "1.5, 4.5", "1.5, 5", "2, -5", "2, -4.5", "2, -4", "2, -3.5", "2, -3", "2, -2.5", "2, -2", "2, -1.5", "2, -1", "2, -0.5", "2, 0", "2, 0.5", "2, 1", "2, 1.5", "2, 2", "2, 2.5", "2, 3", "2, 3.5", "2, 4", "2, 4.5", "2, 5", "2.5, -5", "2.5, -4.5", "2.5, -4", "2.5, -3.5", "2.5, -3", "2.5, -2.5", "2.5, -2", "2.5, -1.5", "2.5, -1", "2.5, -0.5", "2.5, 0", "2.5, 0.5", "2.5, 1", "2.5, 1.5", "2.5, 2", "2.5, 2.5", "2.5, 3", "2.5, 3.5", "2.5, 4", "2.5, 4.5", "2.5, 5", "3, -5", "3, -4.5", "3, -4", "3, -3.5", "3, -3", "3, -2.5", "3, -2", "3, -1.5", "3, -1", "3, -0.5", "3, 0", "3, 0.5", "3, 1", "3, 1.5", "3, 2", "3, 2.5", "3, 3", "3, 3.5", "3, 4", "3, 4.5", "3, 5", "3.5, -5", "3.5, -4.5", "3.5, -4", "3.5, -3.5", "3.5, -3", "3.5, -2.5", "3.5, -2", "3.5, -1.5", "3.5, -1", "3.5, -0.5", "3.5, 0", "3.5, 0.5", "3.5, 1", "3.5, 1.5", "3.5, 2", "3.5, 2.5", "3.5, 3", "3.5, 3.5", "3.5, 4", "3.5, 4.5", "3.5, 5", "4, -5", "4, -4.5", "4, -4", "4, -3.5", "4, -3", "4, -2.5", "4, -2", "4, -1.5", "4, -1", "4, -0.5", "4, 0", "4, 0.5", "4, 1", "4, 1.5", "4, 2", "4, 2.5", "4, 3", "4, 3.5", "4, 4", "4, 4.5", "4, 5", "4.5, -5", "4.5, -4.5", "4.5, -4", "4.5, -3.5", "4.5, -3", "4.5, -2.5", "4.5, -2", "4.5, -1.5", "4.5, -1", "4.5, -0.5", "4.5, 0", "4.5, 0.5", "4.5, 1", "4.5, 1.5", "4.5, 2", "4.5, 2.5", "4.5, 3", "4.5, 3.5", "4.5, 4", "4.5, 4.5", "4.5, 5", "5, -5", "5, -4.5", "5, -4", "5, -3.5", "5, -3", "5, -2.5", "5, -2", "5, -1.5", "5, -1", "5, -0.5", "5, 0", "5, 0.5", "5, 1", "5, 1.5", "5, 2", "5, 2.5", "5, 3", "5, 3.5", "5, 4", "5, 4.5", "5, 5" ],
+"update": [
+ "geom2_point_labels",
+"geom3_rect_labels",
+"geom4_text_labels",
+"geom5_tile_heat1960",
+"geom6_point_heat1960" 
+],
+"duration":      500 
+},
+"offset2011": {
+ "is.variable.value": true,
+"type": "single",
+"showSelected": true,
+"clickSelects": true,
+"selected": "0, 0",
+"levels": [ "-5, -5", "-5, -4.5", "-5, -4", "-5, -3.5", "-5, -3", "-5, -2.5", "-5, -2", "-5, -1.5", "-5, -1", "-5, -0.5", "-5, 0", "-5, 0.5", "-5, 1", "-5, 1.5", "-5, 2", "-5, 2.5", "-5, 3", "-5, 3.5", "-5, 4", "-5, 4.5", "-5, 5", "-4.5, -5", "-4.5, -4.5", "-4.5, -4", "-4.5, -3.5", "-4.5, -3", "-4.5, -2.5", "-4.5, -2", "-4.5, -1.5", "-4.5, -1", "-4.5, -0.5", "-4.5, 0", "-4.5, 0.5", "-4.5, 1", "-4.5, 1.5", "-4.5, 2", "-4.5, 2.5", "-4.5, 3", "-4.5, 3.5", "-4.5, 4", "-4.5, 4.5", "-4.5, 5", "-4, -5", "-4, -4.5", "-4, -4", "-4, -3.5", "-4, -3", "-4, -2.5", "-4, -2", "-4, -1.5", "-4, -1", "-4, -0.5", "-4, 0", "-4, 0.5", "-4, 1", "-4, 1.5", "-4, 2", "-4, 2.5", "-4, 3", "-4, 3.5", "-4, 4", "-4, 4.5", "-4, 5", "-3.5, -5", "-3.5, -4.5", "-3.5, -4", "-3.5, -3.5", "-3.5, -3", "-3.5, -2.5", "-3.5, -2", "-3.5, -1.5", "-3.5, -1", "-3.5, -0.5", "-3.5, 0", "-3.5, 0.5", "-3.5, 1", "-3.5, 1.5", "-3.5, 2", "-3.5, 2.5", "-3.5, 3", "-3.5, 3.5", "-3.5, 4", "-3.5, 4.5", "-3.5, 5", "-3, -5", "-3, -4.5", "-3, -4", "-3, -3.5", "-3, -3", "-3, -2.5", "-3, -2", "-3, -1.5", "-3, -1", "-3, -0.5", "-3, 0", "-3, 0.5", "-3, 1", "-3, 1.5", "-3, 2", "-3, 2.5", "-3, 3", "-3, 3.5", "-3, 4", "-3, 4.5", "-3, 5", "-2.5, -5", "-2.5, -4.5", "-2.5, -4", "-2.5, -3.5", "-2.5, -3", "-2.5, -2.5", "-2.5, -2", "-2.5, -1.5", "-2.5, -1", "-2.5, -0.5", "-2.5, 0", "-2.5, 0.5", "-2.5, 1", "-2.5, 1.5", "-2.5, 2", "-2.5, 2.5", "-2.5, 3", "-2.5, 3.5", "-2.5, 4", "-2.5, 4.5", "-2.5, 5", "-2, -5", "-2, -4.5", "-2, -4", "-2, -3.5", "-2, -3", "-2, -2.5", "-2, -2", "-2, -1.5", "-2, -1", "-2, -0.5", "-2, 0", "-2, 0.5", "-2, 1", "-2, 1.5", "-2, 2", "-2, 2.5", "-2, 3", "-2, 3.5", "-2, 4", "-2, 4.5", "-2, 5", "-1.5, -5", "-1.5, -4.5", "-1.5, -4", "-1.5, -3.5", "-1.5, -3", "-1.5, -2.5", "-1.5, -2", "-1.5, -1.5", "-1.5, -1", "-1.5, -0.5", "-1.5, 0", "-1.5, 0.5", "-1.5, 1", "-1.5, 1.5", "-1.5, 2", "-1.5, 2.5", "-1.5, 3", "-1.5, 3.5", "-1.5, 4", "-1.5, 4.5", "-1.5, 5", "-1, -5", "-1, -4.5", "-1, -4", "-1, -3.5", "-1, -3", "-1, -2.5", "-1, -2", "-1, -1.5", "-1, -1", "-1, -0.5", "-1, 0", "-1, 0.5", "-1, 1", "-1, 1.5", "-1, 2", "-1, 2.5", "-1, 3", "-1, 3.5", "-1, 4", "-1, 4.5", "-1, 5", "-0.5, -5", "-0.5, -4.5", "-0.5, -4", "-0.5, -3.5", "-0.5, -3", "-0.5, -2.5", "-0.5, -2", "-0.5, -1.5", "-0.5, -1", "-0.5, -0.5", "-0.5, 0", "-0.5, 0.5", "-0.5, 1", "-0.5, 1.5", "-0.5, 2", "-0.5, 2.5", "-0.5, 3", "-0.5, 3.5", "-0.5, 4", "-0.5, 4.5", "-0.5, 5", "0, -5", "0, -4.5", "0, -4", "0, -3.5", "0, -3", "0, -2.5", "0, -2", "0, -1.5", "0, -1", "0, -0.5", "0, 0", "0, 0.5", "0, 1", "0, 1.5", "0, 2", "0, 2.5", "0, 3", "0, 3.5", "0, 4", "0, 4.5", "0, 5", "0.5, -5", "0.5, -4.5", "0.5, -4", "0.5, -3.5", "0.5, -3", "0.5, -2.5", "0.5, -2", "0.5, -1.5", "0.5, -1", "0.5, -0.5", "0.5, 0", "0.5, 0.5", "0.5, 1", "0.5, 1.5", "0.5, 2", "0.5, 2.5", "0.5, 3", "0.5, 3.5", "0.5, 4", "0.5, 4.5", "0.5, 5", "1, -5", "1, -4.5", "1, -4", "1, -3.5", "1, -3", "1, -2.5", "1, -2", "1, -1.5", "1, -1", "1, -0.5", "1, 0", "1, 0.5", "1, 1", "1, 1.5", "1, 2", "1, 2.5", "1, 3", "1, 3.5", "1, 4", "1, 4.5", "1, 5", "1.5, -5", "1.5, -4.5", "1.5, -4", "1.5, -3.5", "1.5, -3", "1.5, -2.5", "1.5, -2", "1.5, -1.5", "1.5, -1", "1.5, -0.5", "1.5, 0", "1.5, 0.5", "1.5, 1", "1.5, 1.5", "1.5, 2", "1.5, 2.5", "1.5, 3", "1.5, 3.5", "1.5, 4", "1.5, 4.5", "1.5, 5", "2, -5", "2, -4.5", "2, -4", "2, -3.5", "2, -3", "2, -2.5", "2, -2", "2, -1.5", "2, -1", "2, -0.5", "2, 0", "2, 0.5", "2, 1", "2, 1.5", "2, 2", "2, 2.5", "2, 3", "2, 3.5", "2, 4", "2, 4.5", "2, 5", "2.5, -5", "2.5, -4.5", "2.5, -4", "2.5, -3.5", "2.5, -3", "2.5, -2.5", "2.5, -2", "2.5, -1.5", "2.5, -1", "2.5, -0.5", "2.5, 0", "2.5, 0.5", "2.5, 1", "2.5, 1.5", "2.5, 2", "2.5, 2.5", "2.5, 3", "2.5, 3.5", "2.5, 4", "2.5, 4.5", "2.5, 5", "3, -5", "3, -4.5", "3, -4", "3, -3.5", "3, -3", "3, -2.5", "3, -2", "3, -1.5", "3, -1", "3, -0.5", "3, 0", "3, 0.5", "3, 1", "3, 1.5", "3, 2", "3, 2.5", "3, 3", "3, 3.5", "3, 4", "3, 4.5", "3, 5", "3.5, -5", "3.5, -4.5", "3.5, -4", "3.5, -3.5", "3.5, -3", "3.5, -2.5", "3.5, -2", "3.5, -1.5", "3.5, -1", "3.5, -0.5", "3.5, 0", "3.5, 0.5", "3.5, 1", "3.5, 1.5", "3.5, 2", "3.5, 2.5", "3.5, 3", "3.5, 3.5", "3.5, 4", "3.5, 4.5", "3.5, 5", "4, -5", "4, -4.5", "4, -4", "4, -3.5", "4, -3", "4, -2.5", "4, -2", "4, -1.5", "4, -1", "4, -0.5", "4, 0", "4, 0.5", "4, 1", "4, 1.5", "4, 2", "4, 2.5", "4, 3", "4, 3.5", "4, 4", "4, 4.5", "4, 5", "4.5, -5", "4.5, -4.5", "4.5, -4", "4.5, -3.5", "4.5, -3", "4.5, -2.5", "4.5, -2", "4.5, -1.5", "4.5, -1", "4.5, -0.5", "4.5, 0", "4.5, 0.5", "4.5, 1", "4.5, 1.5", "4.5, 2", "4.5, 2.5", "4.5, 3", "4.5, 3.5", "4.5, 4", "4.5, 4.5", "4.5, 5", "5, -5", "5, -4.5", "5, -4", "5, -3.5", "5, -3", "5, -2.5", "5, -2", "5, -1.5", "5, -1", "5, -0.5", "5, 0", "5, 0.5", "5, 1", "5, 1.5", "5, 2", "5, 2.5", "5, 3", "5, 3.5", "5, 4", "5, 4.5", "5, 5" ],
+"update": [
+ "geom2_point_labels",
+"geom3_rect_labels",
+"geom4_text_labels",
+"geom7_tile_heat2011",
+"geom8_point_heat2011" 
+],
+"duration":      500 
+} 
+},
+"plots": {
+ "labels": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "country": {
+ "guide": "legend",
+"geoms": [ "path", "polygon" ],
+"title": "country",
+"class": "country",
+"selector": "country",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "pathcolour": "#F8766D",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "Iceland",
+"polygoncolour": "#F8766D",
+"polygonfill": "#FFFFFF",
+"polygonsize":      0.5,
+"polygonlinetype":        1 
+},
+{
+ "pathcolour": "#00BFC4",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "Singapore",
+"polygoncolour": "#00BFC4",
+"polygonfill": "#FFFFFF",
+"polygonsize":      0.5,
+"polygonlinetype":        1 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     1960,
+    1970,
+    1980,
+    1990,
+    2000,
+    2010 
+] 
+],
+"y": [
+ [
+       60,
+      70,
+      80,
+      90 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     1950,
+    1955,
+    1960,
+    1965,
+    1970,
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020 
+] 
+],
+"y": [
+ [
+       60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+     1960,
+    1970,
+    1980,
+    1990,
+    2000,
+    2010 
+],
+"xlab": [
+ "1960",
+"1970",
+"1980",
+"1990",
+"2000",
+"2010" 
+],
+"xrange": [  1945.57,  2025.43 ],
+"xline": true,
+"xticks": true,
+"y": [
+       60,
+      70,
+      80,
+      90 
+],
+"ylab": [
+ "60",
+"70",
+"80",
+"90" 
+],
+"yrange": [ 58.38489, 90.83347 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "year",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "life.expectancy",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "1960",
+"1970",
+"1980",
+"1990",
+"2000",
+"2010" 
+],
+"ylabs": [
+ "60",
+"70",
+"80",
+"90" 
+],
+"title": "Selected label positions",
+"title_size": "13.2pt",
+"options": {
+ "width":      800,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan":        2,
+"last_in_row": true 
+},
+"geoms": [
+ "geom1_line_labels",
+"geom2_point_labels",
+"geom3_rect_labels",
+"geom4_text_labels" 
+] 
+},
+"heat1960": {
+ "panel_margin_lines":     0.25,
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       60,
+      63,
+      66,
+      69 
+] 
+],
+"y": [
+ [
+       70,
+    72.5,
+      75,
+    77.5 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       60,
+    61.5,
+      63,
+    64.5,
+      66,
+    67.5,
+      69,
+    70.5 
+] 
+],
+"y": [
+ [
+    68.75,
+      70,
+   71.25,
+    72.5,
+   73.75,
+      75,
+   76.25,
+    77.5,
+   78.75 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       60,
+      63,
+      66,
+      69 
+],
+"xlab": [
+ "60",
+"63",
+"66",
+"69" 
+],
+"xrange": [ 59.88483, 71.43483 ],
+"xline": true,
+"xticks": true,
+"y": [
+       70,
+    72.5,
+      75,
+    77.5 
+],
+"ylab": [
+ "70.0",
+"72.5",
+"75.0",
+"77.5" 
+],
+"yrange": [ 67.65171, 79.20171 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "Singapore",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "Iceland",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "60",
+"63",
+"66",
+"69" 
+],
+"ylabs": [
+ "70.0",
+"72.5",
+"75.0",
+"77.5" 
+],
+"title": "Select label positions for 1960",
+"title_size": "13.2pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom5_tile_heat1960",
+"geom6_point_heat1960" 
+] 
+},
+"heat2011": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "point": {
+ "guide": "legend",
+"geoms": "point",
+"title": "point",
+"class": "point",
+"selector": "point",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "pointcolour": "#000000",
+"pointshape":       21,
+"pointsize":      1.5,
+"pointstroke":      0.5,
+"label": "min" 
+} 
+] 
+},
+"RMSE": {
+ "guide": "legend",
+"geoms": "polygon",
+"title": "RMSE",
+"class": "RMSE",
+"selector": null,
+"is_discrete": false,
+"legend_type": "fill",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "polygonfill": "#FFFFFF",
+"polygoncolour": "#000000",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "5" 
+},
+{
+ "polygonfill": "#FFD9CB",
+"polygoncolour": "#000000",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "4" 
+},
+{
+ "polygonfill": "#FFB299",
+"polygoncolour": "#000000",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "3" 
+},
+{
+ "polygonfill": "#FF8969",
+"polygoncolour": "#000000",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "2" 
+},
+{
+ "polygonfill": "#FF5B3A",
+"polygoncolour": "#000000",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "1" 
+},
+{
+ "polygonfill": "#FF0000",
+"polygoncolour": "#000000",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       78,
+      80,
+      82,
+      84,
+      86 
+] 
+],
+"y": [
+ [
+     77.5,
+      80,
+    82.5,
+      85,
+    87.5 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87 
+] 
+],
+"y": [
+ [
+     77.5,
+   78.75,
+      80,
+   81.25,
+    82.5,
+   83.75,
+      85,
+   86.25,
+    87.5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       78,
+      80,
+      82,
+      84,
+      86 
+],
+"xlab": [
+ "78",
+"80",
+"82",
+"84",
+"86" 
+],
+"xrange": [ 76.11768, 87.66768 ],
+"xline": true,
+"xticks": true,
+"y": [
+     77.5,
+      80,
+    82.5,
+      85,
+    87.5 
+],
+"ylab": [
+ "77.5",
+"80.0",
+"82.5",
+"85.0",
+"87.5" 
+],
+"yrange": [ 76.58354, 88.13354 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "Singapore",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "Iceland",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "78",
+"80",
+"82",
+"84",
+"86" 
+],
+"ylabs": [
+ "77.5",
+"80.0",
+"82.5",
+"85.0",
+"87.5" 
+],
+"title": "Select label positions for 2011",
+"title_size": "13.2pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom7_tile_heat2011",
+"geom8_point_heat2011" 
+] 
+} 
+},
+"source": "https://github.com/tdhock/2026-05-nlopt/blob/main/figure-directlabels-grid.R",
+"title": "Linear constraints for label position optimization" 
+}
